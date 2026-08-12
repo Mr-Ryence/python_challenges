@@ -1,7 +1,6 @@
-num=int(input("Enter any number = "))
-if(num<=0):
-     print("Please enter only positive number.")
+num=int(input("Enter any number: "))
+if(num<0):
+     print("please enter only positive number.")
 else: 
-     ## first method
      for i in range(num, 0, -1):
-          print(i*"*")
+          print(i*"*");
